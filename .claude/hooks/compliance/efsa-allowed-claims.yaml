@@ -1,0 +1,186 @@
+# Allégations EFSA autorisées — Référentiel hook DGCCRF
+# Source : Règlement (UE) n°432/2012 + annexes 2014-2025
+# Mise à jour : 2026-01
+#
+# Ce fichier est lu par :
+# - .claude/hooks/compliance/dgccrf-claims-guard.py (validation Write/Edit)
+# - .claude/agents/regulatory-auditor.md (audit contenu)
+# - .claude/agents/product-formulator.md (formulation conforme)
+# - .claude/skills/midi-formulation/ (générateur étiquettes)
+
+vitamines:
+  B6:
+    vnr_mg_per_day: 1.4
+    claims:
+      - "La vitamine B6 contribue à la régulation de l'activité hormonale"
+      - "La vitamine B6 contribue à des fonctions psychologiques normales"
+      - "La vitamine B6 contribue à un métabolisme énergétique normal"
+      - "La vitamine B6 contribue à réduire la fatigue"
+
+  B9:
+    vnr_ug_per_day: 200
+    claims:
+      - "Le folate contribue à des fonctions psychologiques normales"
+      - "Le folate contribue au métabolisme normal de l'homocystéine"
+
+  B12:
+    vnr_ug_per_day: 2.5
+    claims:
+      - "La vitamine B12 contribue à un métabolisme énergétique normal"
+      - "La vitamine B12 contribue à réduire la fatigue"
+      - "La vitamine B12 contribue à des fonctions psychologiques normales"
+
+  C:
+    vnr_mg_per_day: 80
+    claims:
+      - "La vitamine C contribue à la formation normale de collagène pour assurer la fonction normale de la peau"
+      - "La vitamine C contribue à la formation normale de collagène pour assurer la fonction normale des vaisseaux sanguins"
+      - "La vitamine C contribue à réduire la fatigue"
+      - "La vitamine C contribue au fonctionnement normal du système immunitaire"
+
+  D:
+    vnr_ug_per_day: 5
+    claims:
+      - "La vitamine D contribue à une fonction musculaire normale"
+      - "La vitamine D contribue au fonctionnement normal du système immunitaire"
+      - "La vitamine D contribue à des os normaux"
+
+  E:
+    vnr_mg_per_day: 12
+    claims:
+      - "La vitamine E contribue à protéger les cellules contre le stress oxydatif"
+
+mineraux:
+  magnesium:
+    vnr_mg_per_day: 375
+    claims:
+      - "Le magnésium contribue à un fonctionnement normal du système nerveux"
+      - "Le magnésium contribue à des fonctions psychologiques normales"
+      - "Le magnésium contribue à un métabolisme énergétique normal"
+      - "Le magnésium contribue à une fonction musculaire normale"
+      - "Le magnésium contribue à réduire la fatigue"
+
+  fer:
+    vnr_mg_per_day: 14
+    claims:
+      - "Le fer contribue à réduire la fatigue"
+      - "Le fer contribue à un transport normal de l'oxygène dans l'organisme"
+      - "Le fer contribue au fonctionnement normal du système immunitaire"
+
+  zinc:
+    vnr_mg_per_day: 10
+    claims:
+      - "Le zinc contribue au maintien de cheveux normaux"
+      - "Le zinc contribue au maintien d'une peau normale"
+      - "Le zinc contribue au maintien d'ongles normaux"
+
+  calcium:
+    vnr_mg_per_day: 800
+    claims:
+      - "Le calcium est nécessaire au maintien d'une ossature normale"
+      - "Le calcium contribue à une fonction musculaire normale"
+
+nutriments:
+  melatonine:
+    dose_max_journaliere_mg: 1
+    claims:
+      - "La mélatonine contribue à réduire le temps d'endormissement"
+      - "La mélatonine contribue à atténuer les effets du décalage horaire"
+
+  biotine:
+    vnr_ug_per_day: 50
+    claims:
+      - "La biotine contribue au maintien de cheveux normaux"
+      - "La biotine contribue au maintien d'une peau normale"
+      - "La biotine contribue à un métabolisme énergétique normal"
+
+plantes_on_hold:
+  # Statut EFSA "on hold" — utiliser uniquement wording usage traditionnel
+  sauge_officinale:
+    latin: "Salvia officinalis"
+    arrete_2014_listed: true
+    wording_safe: "Plante mellifère, traditionnellement utilisée en infusion"
+
+  houblon:
+    latin: "Humulus lupulus"
+    arrete_2014_listed: true
+    wording_safe: "Plante de la famille des Cannabaceae, utilisée traditionnellement"
+
+  melisse:
+    latin: "Melissa officinalis"
+    arrete_2014_listed: true
+    wording_safe: "Plante aromatique des Lamiaceae"
+
+  valeriane:
+    latin: "Valeriana officinalis"
+    arrete_2014_listed: true
+    wording_safe: "Racine traditionnellement utilisée dans les périodes de tension"
+
+  passiflore:
+    latin: "Passiflora incarnata"
+    arrete_2014_listed: true
+    wording_safe: "Plante grimpante traditionnellement utilisée"
+
+  safran:
+    latin: "Crocus sativus"
+    arrete_2014_listed: true
+    wording_safe: "Pistil utilisé en alimentation. Extrait standardisé en safranal"
+    note: "Privilégier extrait Affron® (titré 8% safranal). Dose max recommandée 30 mg/j."
+
+  rhodiola:
+    latin: "Rhodiola rosea"
+    arrete_2014_listed: true
+    wording_safe: "Plante adaptogène traditionnelle"
+
+  maca:
+    latin: "Lepidium meyenii"
+    arrete_2014_listed: true
+    wording_safe: "Racine cultivée traditionnellement dans les Andes péruviennes"
+
+  ginseng:
+    latin: "Panax ginseng"
+    arrete_2014_listed: true
+    wording_safe: "Racine traditionnellement utilisée"
+
+ingredients_interdits:
+  black_cohosh:
+    latin: "Cimicifuga racemosa"
+    raison: "Avis ANSES — hépatotoxicité signalée"
+    action: "Ne PAS utiliser en V1 MIDI."
+
+  kava:
+    latin: "Piper methysticum"
+    raison: "Suspension EU"
+    action: "Interdit"
+
+  ephedra:
+    latin: "Ephedra sinica"
+    raison: "Interdit en compléments EU"
+    action: "Interdit"
+
+  dhea:
+    raison: "Substance hormonale, classée médicament"
+    action: "Interdit en compléments"
+
+mentions_obligatoires_pack:
+  - "Complément alimentaire"
+  - "Ne se substitue pas à une alimentation variée et équilibrée et à un mode de vie sain"
+  - "Tenir hors de portée des enfants"
+  - "Ne pas dépasser la dose journalière recommandée"
+  - "DDM (date de durabilité minimale)"
+  - "Numéro de lot"
+  - "Coordonnées fabricant ou représentant UE"
+
+avertissements_specifiques_obligatoires:
+  melatonine:
+    - "Déconseillé aux femmes enceintes et allaitantes"
+    - "Déconseillé aux enfants et adolescents"
+    - "Déconseillé aux personnes sous anticoagulants"
+    - "Ne pas conduire après prise"
+  safran:
+    - "Déconseillé aux femmes enceintes et allaitantes"
+  ginseng:
+    - "Déconseillé aux femmes enceintes"
+    - "Déconseillé en cas d'hypertension"
+  fer:
+    - "Une consommation excessive peut provoquer des troubles digestifs"
